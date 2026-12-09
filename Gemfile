@@ -9,5 +9,7 @@ gemspec
 gem "isodoc-i18n", github: "metanorma/isodoc-i18n", branch: "main"
 gem "metanorma-plugin-lutaml", github: "metanorma/metanorma-plugin-lutaml", branch: "main"
 gem "kaleidl", "~> 0.1"
+gem "rubocop-rake"
+gem "rubocop-rspec"
 
 eval_gemfile("Gemfile.devel") rescue nil
